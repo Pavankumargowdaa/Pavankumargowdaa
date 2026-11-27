@@ -14,7 +14,6 @@ I work on the systems that help vehicles sense, decide and act safely: fusing ca
 | Domain | Details |
 |---|---|
 | **Perception & Signal Processing** | Camera–LiDAR sensor fusion, 3D object detection, computer vision, benchmarking against ground truth |
-| **Wireless & Communication** | 5G usage scenarios & KPIs, 6G concepts (ISAC, AI-native networks), MQTT, CAN / LIN / FlexRay / Ethernet |
 | **Embedded** | STM32 (ARM Cortex-M), Embedded C/C++, FreeRTOS, AUTOSAR Classic, Raspberry Pi |
 | **Modelling & Control** | MATLAB/Simulink, sliding mode control, vehicle dynamics, SIL / PIL validation |
 | **Automotive Safety** | ISO 26262, SOTIF, FMEA (AIAG & VDA), FTA, FMEDA, ISO 21434, ASPICE, IBM DOORS |
